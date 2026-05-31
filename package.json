@@ -1,0 +1,18 @@
+{
+  "name": "assignment15",
+  "version": "1.0.0",
+  "description": "TypeScript OOP solution for Assignment 15 notes management system.",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "ts-node src/index.ts",
+    "type-check": "tsc --noEmit"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "ts-node": "^10.9.2",
+    "typescript": "^6.0.2"
+  }
+}
